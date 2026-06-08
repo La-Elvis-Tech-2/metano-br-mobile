@@ -262,8 +262,7 @@ FIAP Global Solution 2026.1.
 
 | Nome | RM |
 | ---- | -- |
-| Integrante 1 | RM000000 |
-| Integrante 2 | RM000000 |
-| Integrante 3 | RM000000 |
-| Integrante 4 | RM000000 |
-| Integrante 5 | RM000000 |
+| Leonardo Rocha Scarpitta | RM555460 |
+| Gustavo Morais Ildefonso | RM554972 |
+| Murilo Justi Rodrigues | RM554512 |
+| Vitor Alves Titus Eskes | RM555137 |
