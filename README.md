@@ -1,8 +1,8 @@
 # MetanoBR
 
-Inteligencia orbital contra o metano. Aplicativo mobile, em React Native com Expo, que detecta
-vazamentos de metano por satelite e converte cada pluma detectada em uma decisao acionavel, com
-retorno ambiental e financeiro mensuravel.
+Inteligência orbital contra o metano. Aplicativo mobile, em React Native com Expo, que detecta
+vazamentos de metano por satélite e converte cada pluma detectada em uma decisão acionável, com
+retorno ambiental e financeiro mensurável.
 
 ![Expo SDK](https://img.shields.io/badge/Expo_SDK-54-000020)
 ![React Native](https://img.shields.io/badge/React_Native-0.81-20232A)
@@ -10,84 +10,91 @@ retorno ambiental e financeiro mensuravel.
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)
 ![Plataformas](https://img.shields.io/badge/Plataformas-Android%20e%20iOS-2F7D4F)
 
-Projeto desenvolvido para a FIAP Global Solution 2026.1 — tema de industria espacial aplicada ao
+Projeto desenvolvido para a FIAP Global Solution 2026.1 — tema de indústria espacial aplicada ao
 monitoramento ambiental do Brasil.
 
 ---
 
-## Sumario
+## Sumário
 
-1. [Visao geral](#visao-geral)
+1. [Visão geral](#visao-geral)
 2. [Arquitetura de quatro camadas](#arquitetura-de-quatro-camadas)
-3. [Perfis de usuario](#perfis-de-usuario)
+3. [Perfis de usuário](#perfis-de-usuario)
 4. [Alinhamento com os ODS da ONU](#alinhamento-com-os-ods-da-onu)
 5. [Telas](#telas)
 6. [Identidade visual](#identidade-visual)
-7. [Arquitetura tecnica](#arquitetura-tecnica)
-8. [Integracao com o backend e modo de demonstracao](#integracao-com-o-backend-e-modo-de-demonstracao)
+7. [Arquitetura técnica](#arquitetura-tecnica)
+8. [Integração com o backend e modo de demonstração](#integracao-com-o-backend-e-modo-de-demonstracao)
 9. [Estrutura de pastas](#estrutura-de-pastas)
 10. [Como executar](#como-executar)
-11. [Stack tecnologica](#stack-tecnologica)
+11. [Stack tecnológica](#stack-tecnologica)
 12. [Requisitos atendidos](#requisitos-atendidos)
-13. [Fontes cientificas](#fontes-cientificas)
+13. [Fontes científicas](#fontes-cientificas)
 14. [Equipe](#equipe)
 
 ---
 
-## Visao geral
+## Visão geral
 
 O metano (CH4) possui potencial de aquecimento global aproximadamente 80 vezes superior ao do CO2
-nos primeiros 20 anos apos a emissao. O Brasil esta entre os maiores emissores mundiais, porem a
-fiscalizacao tradicional e lenta, pontual e de alto custo operacional.
+nos primeiros 20 anos após a emissão. O Brasil está entre os maiores emissores mundiais, porém a
+fiscalização tradicional é lenta, pontual e de alto custo operacional.
 
-O MetanoBR fecha o ciclo que vai da observacao orbital ate o plano de acao executavel, organizando a
-informacao em quatro camadas encadeadas: deteccao, identificacao da fonte, prescricao de medidas e
-verificacao de impacto. O resultado e uma ferramenta que transforma um dado tecnico de satelite em
-uma decisao de gestao, com custo, prazo de retorno e potencial de credito de carbono associados.
+O MetanoBR fecha o ciclo que vai da observação orbital até o plano de ação executável, organizando a
+informação em quatro camadas encadeadas: detecção, identificação da fonte, prescrição de medidas e
+verificação de impacto. O resultado é uma ferramenta que transforma um dado técnico de satélite em
+uma decisão de gestão, com custo, prazo de retorno e potencial de crédito de carbono associados.
 
 ---
 
 ## Arquitetura de quatro camadas
 
-| Camada | Funcao | Origem dos dados |
-| ------ | ------ | ---------------- |
-| 1. Deteccao | Identifica plumas de CH4 por satelite (Sentinel-5P / TROPOMI), com concentracao, taxa de emissao e indice de confianca. | Backend ou demonstracao |
-| 2. Identificacao | Cruza a pluma com bases geoespaciais publicas para inferir a fonte provavel (aterro, refino, rebanho, mineracao, emissao urbana). | Backend ou demonstracao |
-| 3. Prescricao | Gera um plano de acao com custo estimado, reducao esperada, payback, fornecedores e linha de credito. | Demonstracao |
-| 4. Verificacao | Certifica o tCO2e evitado e o valor em creditos de carbono apos a reverificacao satelital. | Demonstracao |
+| Camada        | Função | Origem dos dados |
+| ------------- | ------ | ---------------- |
+| 1. Detecção   | Identifica plumas de CH4 por satélite (Sentinel-5P / TROPOMI), com concentração, taxa de emissão e índice de confiança. | Backend ou demonstração |
+| 2. Identificação | Cruza a pluma com bases geoespaciais públicas para inferir a fonte provável (aterro, refino, rebanho, mineração, emissão urbana). | Backend ou demonstração |
+| 3. Prescrição | Gera um plano de ação com custo estimado, redução esperada, payback, fornecedores e linha de crédito. | Demonstração |
+| 4. Verificação | Certifica o tCO2e evitado e o valor em créditos de carbono após a reavaliação satelital. | Demonstração |
 
 ---
 
-## Perfis de usuario
+## Perfis de usuário
 
-O painel se adapta ao perfil selecionado no onboarding, ajustando saudacao e foco de analise:
+O painel se adapta ao perfil selecionado no onboarding, ajustando saudação e foco de análise:
 
-- Prefeito ou prefeita — gestao municipal, com enfase em aterros sanitarios e biogas.
-- Pecuarista — producao rural, com enfase em emissoes entericas e no Plano ABC+.
-- Refinaria — oleo e gas, com enfase em deteccao de vazamentos pelo protocolo LDAR.
-- Governo ou auditor — fiscalizacao independente, com visao nacional do territorio.
+- Prefeito ou prefeita — gestão municipal, com ênfase em aterros sanitários e biogás.
+- Pecuarista — produção rural, com ênfase em emissões entéricas e no Plano ABC+.
+- Refinaria — óleo e gás, com ênfase em detecção de vazamentos pelo protocolo LDAR.
+- Governo ou auditor — fiscalização independente, com visão nacional do território.
 
 ---
 
 ## Alinhamento com os ODS da ONU
 
-- ODS 7 — Energia limpa e acessivel (biogas e recuperacao de gas).
-- ODS 11 — Cidades e comunidades sustentaveis (aterros e saneamento).
-- ODS 12 — Consumo e producao responsaveis (LDAR e eficiencia).
-- ODS 13 — Acao contra a mudanca global do clima (reducao de CH4).
+- ODS 7 — Energia limpa e acessível (biogás e recuperação de gás).
+- ODS 11 — Cidades e comunidades sustentáveis (aterros e saneamento).
+- ODS 12 — Consumo e produção responsáveis (LDAR e eficiência).
+- ODS 13 — Ação contra a mudança global do clima (redução de CH4).
 
 ---
 
 ## Telas
 
-1. Onboarding — apresentacao em carrossel horizontal com a proposta da solucao, as quatro camadas e a selecao de perfil.
-2. Painel — mapa monocromatico do Brasil destacando as areas mais criticas em vermelho, indicadores principais e tres graficos (distribuicao por fonte, tendencia de concentracao e severidade).
-3. Incidentes — lista com busca textual, filtros por fonte, ordenacao e acao flutuante para registrar nova deteccao.
-4. Detalhe do incidente — as quatro camadas completas e a marcacao de falso positivo.
-5. Novo incidente — formulario validado, com persistencia local em fila de pendentes quando offline.
-6. Satelites — constelacao de monitoramento, com ativacao, desativacao e registro de novos sensores.
-7. Certificados — carteira da camada de verificacao, com tCO2e evitado e valor em creditos.
-8. Ajustes — tema claro ou escuro, perfil e persona, e informacoes do aplicativo (ODS, fontes cientificas e equipe).
+### Visão geral do app
+
+O MetanoBR foi desenhado para que um gestor consiga sair da visão nacional para o incidente específico em poucos toques, mantendo sempre à vista o impacto ambiental e financeiro de cada decisão.
+
+| Apresentação | Dashboard e visão geral |
+| --- | --- |
+| <img width="220" alt="Onboarding e seleção de perfil" src="https://github.com/user-attachments/assets/5a3d0f94-8e86-4ea9-865b-6a2ede0bf7cd" /> | <img width="220" alt="Dashboard com indicadores e mapa" src="https://github.com/user-attachments/assets/5383a952-4ff6-4555-b455-72d005898224" /> |
+
+| Lista de incidentes | Detalhe do incidente |
+| --- | --- |
+| <img width="220" alt="Lista de incidentes priorizados por severidade" src="https://github.com/user-attachments/assets/fed2b8ff-424b-4b7c-bb5a-a2812fdd3a22" /> | <img width="220" alt="Detalhe do incidente com plano de ação" src="https://github.com/user-attachments/assets/7bb1eacb-2f12-4656-a7b7-2a35d1bf69fd" /> |
+
+| Lista de satélites | Ajustes e detalhes  |
+| --- | --- |
+| <img width="220" alt="Formulário de novo incidente com validação" src="https://github.com/user-attachments/assets/1ba03314-394e-44b9-954e-3659f10a35de" /> | <img width="220" alt="Lista de certificados e tCO2e evitado" src="https://github.com/user-attachments/assets/aa6d706a-b228-43f0-a3cd-eae8b6dfeb33" /> |
 
 ---
 
@@ -95,13 +102,13 @@ O painel se adapta ao perfil selecionado no onboarding, ajustando saudacao e foc
 
 O aplicativo adota um sistema de design minimalista e neutro:
 
-- Base cromatica em preto, branco e tons de cinza.
-- Verde como unico acento de marca (verde escuro no tema claro e verde mais vivo no tema escuro).
-- Vermelho reservado exclusivamente para sinalizacao de alertas criticos.
+- Base cromática em preto, branco e tons de cinza.
+- Verde como único acento de marca (verde escuro no tema claro e verde mais vivo no tema escuro).
+- Vermelho reservado exclusivamente para sinalização de alertas críticos.
 - Mapa do Brasil renderizado em SVG, em escala de cinza, com destaque vermelho para os focos mais graves.
-- Tipografia compacta, cantos discretos e superficies planas apoiadas em bordas finas.
-- Suporte completo a tema claro e escuro, controlado por tokens centrais de cor, tipografia e espacamento.
-
+- Tipografia compacta, cantos discretos e superfícies planas apoiadas em bordas finas.
+- Suporte completo a tema claro e escuro, controlado por tokens centrais de cor, tipografia e espaçamento.
+  
 ---
 
 ## Arquitetura tecnica
